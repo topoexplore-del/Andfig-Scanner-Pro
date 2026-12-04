@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04 04:24:33 (Hora Colombia)",
+  "checked_at": "2026-12-04 06:12:36 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
@@ -10,97 +10,10 @@
     "drawdown_52w_pct": -5.12,
     "realized_vol_20d": 31.5
   },
-  "confirmed": 2,
-  "signals": [
-    {
-      "ticker": "TOST",
-      "composite": 85,
-      "prob": 95,
-      "buffett": 35,
-      "mos": -74.8,
-      "rs_rank": 79,
-      "asof": "2026-12-03",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "zones": {
-        "entry": 35.18,
-        "tp1": 36.67,
-        "tp2": 38.16,
-        "sl": 32.95
-      },
-      "periods": [
-        "1 Semana",
-        "3 Meses",
-        "6 Meses"
-      ]
-    },
-    {
-      "ticker": "DGX",
-      "composite": 76,
-      "prob": 95,
-      "buffett": 40,
-      "mos": -52.7,
-      "rs_rank": 88,
-      "asof": "2026-12-03",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "zones": {
-        "entry": 262.85,
-        "tp1": 268.53,
-        "tp2": 274.21,
-        "sl": 254.33
-      },
-      "periods": [
-        "3 Meses"
-      ]
-    }
-  ],
+  "confirmed": 0,
+  "signals": [],
   "watchlist": [
     {
-      "ticker": "EOG",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "APA",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "BBY",
-      "failed": [
-        "Analysis"
-      ]
-    },
-    {
-      "ticker": "CF",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "COP",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "OKE",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "AR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "NXPI",
       "failed": [
         "Radar"
@@ -110,12 +23,6 @@
       "ticker": "NXPI",
       "failed": [
         "Radar"
-      ]
-    },
-    {
-      "ticker": "ACN",
-      "failed": [
-        "Entry Zones"
       ]
     },
     {
@@ -125,27 +32,75 @@
       ]
     },
     {
-      "ticker": "TER",
+      "ticker": "POWL",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "APH",
+      "ticker": "ANET",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "RSI",
+      "ticker": "MPWR",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "SEZL",
+      "ticker": "PLTR",
       "failed": [
         "Radar"
+      ]
+    },
+    {
+      "ticker": "LMT",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "MPWR",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "LMT",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "SARO",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "DEO",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "CALY",
+      "failed": [
+        "Analysis"
       ]
     }
   ]
