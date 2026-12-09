@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08 02:35:56 (Hora Colombia)",
+  "checked_at": "2026-12-08 20:06:25 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -167,7 +167,7 @@
       ]
     },
     {
-      "ticker": "POWL",
+      "ticker": "APH",
       "failed": [
         "Radar"
       ]
