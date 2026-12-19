@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18 19:01:57 (Hora Colombia)",
+  "checked_at": "2026-12-18 20:07:52 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,15 +10,107 @@
     "drawdown_52w_pct": -6.64,
     "realized_vol_20d": 29.9
   },
-  "confirmed": 1,
+  "confirmed": 6,
   "signals": [
+    {
+      "ticker": "SEZL",
+      "composite": 85,
+      "prob": 95,
+      "buffett": 85,
+      "mos": -80.7,
+      "rs_rank": 73,
+      "asof": "2026-12-18",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 157.14,
+        "tp1": 168.17,
+        "tp2": 179.2,
+        "sl": 140.59
+      },
+      "periods": [
+        "1 Semana",
+        "1 Mes",
+        "3 Meses",
+        "6 Meses",
+        "1 A\u00f1o"
+      ]
+    },
+    {
+      "ticker": "CBOE",
+      "composite": 85,
+      "prob": 95,
+      "buffett": 85,
+      "mos": -63.9,
+      "rs_rank": 73,
+      "asof": "2026-12-18",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 367.38,
+        "tp1": 378.41,
+        "tp2": 389.44,
+        "sl": 350.83
+      },
+      "periods": [
+        "3 Meses",
+        "6 Meses"
+      ]
+    },
+    {
+      "ticker": "NDAQ",
+      "composite": 76,
+      "prob": 95,
+      "buffett": 70,
+      "mos": -62.5,
+      "rs_rank": 70,
+      "asof": "2026-12-18",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 111.47,
+        "tp1": 114.1,
+        "tp2": 116.73,
+        "sl": 107.53
+      },
+      "periods": [
+        "1 Mes",
+        "3 Meses",
+        "6 Meses"
+      ]
+    },
+    {
+      "ticker": "DGX",
+      "composite": 76,
+      "prob": 95,
+      "buffett": 40,
+      "mos": -53.9,
+      "rs_rank": 66,
+      "asof": "2026-12-18",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 270.17,
+        "tp1": 275.64,
+        "tp2": 281.11,
+        "sl": 261.97
+      },
+      "periods": [
+        "1 Semana",
+        "3 Meses"
+      ]
+    },
     {
       "ticker": "SARO",
       "composite": 66,
       "prob": 95,
       "buffett": 5,
       "mos": -50.3,
-      "rs_rank": 97,
+      "rs_rank": 72,
       "asof": "2026-12-18",
       "live": null,
       "status": null,
@@ -31,6 +123,28 @@
       },
       "periods": [
         "1 Mes",
+        "3 Meses",
+        "6 Meses"
+      ]
+    },
+    {
+      "ticker": "SPGI",
+      "composite": 64,
+      "prob": 95,
+      "buffett": 90,
+      "mos": -65.3,
+      "rs_rank": 68,
+      "asof": "2026-12-18",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 458.01,
+        "tp1": 469.09,
+        "tp2": 480.17,
+        "sl": 441.39
+      },
+      "periods": [
         "3 Meses",
         "6 Meses"
       ]
@@ -56,15 +170,51 @@
       ]
     },
     {
-      "ticker": "MU",
+      "ticker": "VLO",
       "failed": [
-        "Earnings en 0d (blackout)"
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "PARR",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "QNST",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "CTSH",
+      "failed": [
+        "Radar"
       ]
     },
     {
       "ticker": "MU",
       "failed": [
-        "Earnings en 0d (blackout)"
+        "RS (r\u00e9gimen neutral)"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "failed": [
+        "RS (r\u00e9gimen neutral)"
+      ]
+    },
+    {
+      "ticker": "OKE",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "TSM",
+      "failed": [
+        "Radar"
       ]
     },
     {
@@ -74,55 +224,19 @@
       ]
     },
     {
+      "ticker": "META",
+      "failed": [
+        "RS (r\u00e9gimen neutral)"
+      ]
+    },
+    {
       "ticker": "NXPI",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "POWL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "POWL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "ANET",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MPWR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PLTR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "AVGO",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "ALAB",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MPWR",
+      "ticker": "TSM",
       "failed": [
         "Radar"
       ]
