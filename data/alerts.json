@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24 15:24:44 (Hora Colombia)",
+  "checked_at": "2026-12-24 19:59:32 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
@@ -20,19 +20,7 @@
       ]
     },
     {
-      "ticker": "POWL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "ANET",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MPWR",
       "failed": [
         "Radar"
       ]
@@ -47,36 +35,6 @@
       "ticker": "AVGO",
       "failed": [
         "Radar"
-      ]
-    },
-    {
-      "ticker": "ALAB",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "AMD",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "FXI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "BSCS",
-      "failed": [
-        "Game Theory"
-      ]
-    },
-    {
-      "ticker": "BSCT",
-      "failed": [
-        "Game Theory"
       ]
     }
   ]
