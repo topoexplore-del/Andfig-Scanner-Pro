@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30 20:31:34 (Hora Colombia)",
+  "checked_at": "2026-12-30 21:10:24 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
@@ -12,12 +12,5 @@
   },
   "confirmed": 0,
   "signals": [],
-  "watchlist": [
-    {
-      "ticker": "JMST",
-      "failed": [
-        "Game Theory"
-      ]
-    }
-  ]
+  "watchlist": []
 }
